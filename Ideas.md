@@ -1,1 +1,1 @@
-Welcome to the pokequiz wiki!
+Post your ideas for the game here !
